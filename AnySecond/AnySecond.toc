@@ -1,0 +1,16 @@
+## Interface: 16001
+## Title: |cffe0a87fAny Second|r
+## Notes: Your cooldowns, buffs, trinkets and potions in rows, on a runway or in wings. It shows what is coming back, never what to press.
+## Author: Fatedfr
+## Version: 0.1.0
+## SavedVariables: AnySecondDB
+## IconTexture: Interface\AddOns\AnySecond\Media\icon
+## OptionalDeps: CommandCenter
+## X-License: All rights reserved
+
+Kit\Core.lua
+Kit\Widgets.lua
+Kit\Arrange.lua
+Kit\Window.lua
+Track.lua
+Main.lua

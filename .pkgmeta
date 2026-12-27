@@ -1,0 +1,9 @@
+package-as: AnySecond
+
+move-folders:
+  AnySecond/AnySecond: AnySecond
+
+ignore:
+  - README.md
+  - LICENSE
+  - .github
