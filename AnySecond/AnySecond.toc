@@ -1,8 +1,8 @@
 ## Interface: 16001
 ## Title: |cffe0a87fAny Second|r
-## Notes: Your cooldowns, buffs, trinkets and potions in rows, on a runway or in wings. One key for your reactions, with your interrupt and finishers beside it.
+## Notes: Your cooldowns, buffs, trinkets and potions in rows, on a runway or in wings. One key for your interrupt, your reactions and your finishers.
 ## Author: Fatedfr
-## Version: 0.6.0
+## Version: 0.6.1
 ## SavedVariables: AnySecondDB
 ## IconTexture: Interface\AddOns\AnySecond\Media\icon
 ## OptionalDeps: CommandCenter
