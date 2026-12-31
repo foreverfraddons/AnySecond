@@ -2,7 +2,7 @@
 
 > **All rights reserved.** You may install Any Second and use it for your own play. Copying, changing or reusing its code, designs, artwork or texts, or uploading it anywhere else, is not allowed without written permission. See [LICENSE](LICENSE).
 
-An addon for **World of Warcraft: Forever**. Your cooldowns, buffs, trinkets and potions in rows, on a runway or in wings. It shows what is coming back, never what to press.
+An addon for **World of Warcraft: Forever**. Your cooldowns, buffs, trinkets and potions in rows, on a runway or in wings. One key for your reactions, with your interrupt and finishers beside it.
 
 ## Using it
 - `/anysecond` or `/any` opens the settings. Also: `on`, `off`, `move`, `reset`, `debug`.
